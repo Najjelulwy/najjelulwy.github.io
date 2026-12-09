@@ -1,0 +1,39 @@
+PUSAT TUTORIAL KAVLINGPRO
+========================
+Paket HTML statis: 12 tutorial (01–12), video iklan, dan 24 FAQ.
+Episode 05–12 menggunakan versi narasi terbaru. Tanpa instalasi.
+
+MEMBUKA
+1. Ekstrak ZIP. Jangan membuka index.html dari dalam ZIP.
+2. Buka index.html di browser. Folder video dan poster harus berada
+   di sebelah index.html. Jika browser HP tidak mengizinkan membuka aset
+   lokal, gunakan browser desktop atau unggah paket ke hosting preview.
+3. Video diputar hanya saat tombolnya ditekan.
+
+MENAMBAH TUTORIAL
+1. Simpan MP4 baru di folder video, misalnya video/tutorial-13.mp4.
+   Simpan gambar sampul JPG di folder poster, misalnya poster/tutorial-13.jpg.
+2. Edit index.html dengan editor teks. Cari MULAI DAFTAR TUTORIAL.
+3. Salin satu blok lengkap <article class="card"> sampai </article>.
+   Tempel sebelum komentar AKHIR DAFTAR TUTORIAL.
+4. Ubah id (misalnya pelajaran-13), nomor, durasi, judul, ringkasan,
+   rute dari menu Utama,
+   serta src, data-video, data-title, dan aria-label pada blok baru.
+5. Perbarui jumlah tutorial jika bertambah. Simpan, muat ulang, dan uji.
+
+MENAMBAH FAQ
+Cari MULAI DAFTAR FAQ di index.html. Salin satu blok <details> sampai
+</details>. Ubah isi <summary> untuk pertanyaan dan <p> untuk jawaban.
+Pencarian otomatis mencakup pertanyaan dan jawaban yang baru.
+
+MENGGANTI IKLAN
+Ganti video/iklan-kavlingpro.mp4 dan poster/iklan-kavlingpro.jpg.
+Perbarui durasi di index.html jika berubah.
+
+MENGUNGGAH KE HOSTING
+Unggah index.html beserta folder video dan poster ke direktori publik
+hosting, dengan struktur yang sama. Bila hosting sudah punya panduan,
+cadangkan versi lama dan uji paket ini di jalur terpisah sebelum
+menjadikannya halaman utama. Jangan unggah ZIP sebagai pengganti index.html.
+Periksa ulang video, data yang terlihat di layar, dan izin publikasi
+untuk rekaman, narasi, musik, serta materi iklan sebelum tayang publik.
